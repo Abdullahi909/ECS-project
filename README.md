@@ -14,7 +14,7 @@ The manual AWS deployment (ClickOps) is complete. The project is now at the Terr
 | Recreate the infrastructure with Terraform | Current stage |
 | Automate build and deployment | Planned |
 
-Screenshots and other evidence from the manual deployment will be added later.
+Screenshots of the manual deployment are available in [evidence/clickops](evidence/clickops/).
 
 ## Architecture
 
